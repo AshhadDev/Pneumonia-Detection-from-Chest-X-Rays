@@ -1,0 +1,98 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# IDEs
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Python Build
+# ==========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# TensorFlow Models
+# (Keep trained models out of Git)
+# ==========================
+models/
+*.h5
+*.keras
+*.pb
+*.tflite
+*.onnx
+
+# ==========================
+# Dataset
+# ==========================
+data/
+dataset/
+datasets/
+chest_xray/
+
+# Kaggle Download
+kaggle.json
+
+# ==========================
+# Uploaded Images
+# ==========================
+frontend/static/uploads/*
+!frontend/static/uploads/.gitkeep
+
+# ==========================
+# Cache
+# ==========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# ==========================
+# Coverage
+# ==========================
+.coverage
+htmlcov/
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
